@@ -18,8 +18,8 @@ importers:
         specifier: 2.1.0
         version: 2.1.0(typescript@5.9.3)(zod@4.3.6)
       '@chainflip/utils':
-        specifier: 2.1.4
-        version: 2.1.4
+        specifier: 2.1.7
+        version: 2.1.7
       '@date-fns/utc':
         specifier: ^2.1.1
         version: 2.1.1
@@ -263,8 +263,8 @@ packages:
   '@chainflip/utils@2.1.0':
     resolution: {integrity: sha512-40bNhTaSzQHDAMv2m/QAckwEzsVXmXrdkhDcd+CRil9JFUSeWUlRxRKcwlbtp7FyrA3ql+0G7Guw8+LsX2Jlhw==}
 
-  '@chainflip/utils@2.1.4':
-    resolution: {integrity: sha512-3Q7cPLuLVwIGv9UbHAJLQBL0GS/K15f3aXFhSahsGEsoSseJrwRtRc9bN9uDEpa18FR8REgzmt7bngJ9I6Um5w==}
+  '@chainflip/utils@2.1.7':
+    resolution: {integrity: sha512-Dovz8i8OhFop1J2PLMs0s5Up4/8b5YqGVHkY0aWFZs2ILoGhJl+p/60o3ZcsEmwxJ7ipHIKpPFI2MxRroIT51A==}
 
   '@colors/colors@1.6.0':
     resolution: {integrity: sha512-Ir+AOibqzrIsL6ajt3Rz3LskB7OiMVHqltZmspbW/TJuTVuyOMirVqAkjfY6JISiLHgyNqicAC8AyHHGzNd/dA==}
@@ -1230,8 +1230,8 @@ packages:
     resolution: {integrity: sha512-jCs9ldd7NwzpgXDIf6P3+NrHh9/sD6CQdxHyjQI+h/6rDNo88ypBxxz45UDuZHz9r3tNz7N/VInSVoVdtXEI4A==}
     engines: {node: ^14.21.3 || >=16}
 
-  '@noble/hashes@2.0.1':
-    resolution: {integrity: sha512-XlOlEbQcE9fmuXxrVTXCTlG2nlRXa9Rj3rr5Ue/+tX+nmkgbX720YHh0VR3hBF9xDvwnb8D2shVGOwNx+ulArw==}
+  '@noble/hashes@2.2.0':
+    resolution: {integrity: sha512-IYqDGiTXab6FniAgnSdZwgWbomxpy9FtYvLKs7wCUs2a8RkITG+DFGO1DM9cr+E3/RgADRpFjrKVaJ1z6sjtEg==}
     engines: {node: '>= 20.19.0'}
 
   '@nodelib/fs.scandir@2.1.5':
@@ -1676,6 +1676,9 @@ packages:
     resolution: {integrity: sha512-lIyg0szRfYbiy67j9KN8IyeD7q7hcmqnJ1ddWmNt19ItGpNN64mnllmxUNFIOdOm6by97jlL6wfpTTJrmnjWAA==}
     engines: {node: '>=6.0.0'}
     hasBin: true
+
+  bignumber.js@10.0.2:
+    resolution: {integrity: sha512-E8Wp9O06QA6lneJ4aRUXKYf/1GIomqUEmUMwtIOMtDxf1U52ffJY+y7JBk/8wRafA8qOIqLnXQGqonYXZdBnFQ==}
 
   bignumber.js@9.3.1:
     resolution: {integrity: sha512-Ko0uX15oIUS7wJ3Rb30Fs6SkVbLmPBAKdlm7q9+ak9bbIeFf0MwuBsQV6z7+X768/cHsfg+WlysDWJcmthjsjQ==}
@@ -4055,15 +4058,15 @@ snapshots:
   '@chainflip/utils@2.1.0':
     dependencies:
       '@date-fns/utc': 2.1.1
-      '@noble/hashes': 2.0.1
+      '@noble/hashes': 2.2.0
       bignumber.js: 9.3.1
       date-fns: 4.1.0
 
-  '@chainflip/utils@2.1.4':
+  '@chainflip/utils@2.1.7':
     dependencies:
       '@date-fns/utc': 2.1.1
-      '@noble/hashes': 2.0.1
-      bignumber.js: 9.3.1
+      '@noble/hashes': 2.2.0
+      bignumber.js: 10.0.2
       date-fns: 4.1.0
 
   '@colors/colors@1.6.0': {}
@@ -5126,7 +5129,7 @@ snapshots:
 
   '@noble/hashes@1.8.0': {}
 
-  '@noble/hashes@2.0.1': {}
+  '@noble/hashes@2.2.0': {}
 
   '@nodelib/fs.scandir@2.1.5':
     dependencies:
@@ -5592,6 +5595,8 @@ snapshots:
   balanced-match@4.0.4: {}
 
   baseline-browser-mapping@2.10.0: {}
+
+  bignumber.js@10.0.2: {}
 
   bignumber.js@9.3.1: {}
 
